@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Lab7_BlackBox_Testing_Suite" parallel="methods" thread-count="3">
+    <test name="BlackBox_Tests">
+        <classes>
+            <class name="dtm.tests.TC_DangNhapTest"/>
+            <class name="dtm.tests.TC_GioHangTest"/>
+            <class name="dtm.tests.TC_TimKiemTest"/>
+            <class name="dtm.tests.TC_CheckoutTest"/>
+        </classes>
+    </test>
+</suite>

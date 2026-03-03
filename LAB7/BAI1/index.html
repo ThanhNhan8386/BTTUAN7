@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng Ký Tài Khoản - ShopVN.vn</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-container">
+            <h1>Đăng Ký Tài Khoản - ShopVN.vn</h1>
+            
+            <form id="registerForm" novalidate>
+                <!-- Họ và tên -->
+                <div class="form-group">
+                    <label for="fullName">Họ và tên <span class="required">*</span></label>
+                    <input type="text" id="fullName" name="fullName" required>
+                    <span class="error-message" id="fullNameError"></span>
+                </div>
+
+                <!-- Tên đăng nhập -->
+                <div class="form-group">
+                    <label for="username">Tên đăng nhập <span class="required">*</span></label>
+                    <input type="text" id="username" name="username" required>
+                    <span class="error-message" id="usernameError"></span>
+                </div>
+
+                <!-- Email -->
+                <div class="form-group">
+                    <label for="email">Email <span class="required">*</span></label>
+                    <input type="email" id="email" name="email" required>
+                    <span class="error-message" id="emailError"></span>
+                </div>
+
+                <!-- Số điện thoại -->
+                <div class="form-group">
+                    <label for="phone">Số điện thoại <span class="required">*</span></label>
+                    <input type="tel" id="phone" name="phone" required>
+                    <span class="error-message" id="phoneError"></span>
+                </div>
+
+                <!-- Mật khẩu -->
+                <div class="form-group">
+                    <label for="password">Mật khẩu <span class="required">*</span></label>
+                    <input type="password" id="password" name="password" required>
+                    <span class="error-message" id="passwordError"></span>
+                </div>
+
+                <!-- Xác nhận mật khẩu -->
+                <div class="form-group">
+                    <label for="confirmPassword">Xác nhận mật khẩu <span class="required">*</span></label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" required>
+                    <span class="error-message" id="confirmPasswordError"></span>
+                </div>
+
+                <!-- Ngày sinh -->
+                <div class="form-group">
+                    <label for="birthDate">Ngày sinh</label>
+                    <input type="text" id="birthDate" name="birthDate" placeholder="dd/mm/yyyy">
+                    <span class="error-message" id="birthDateError"></span>
+                </div>
+
+                <!-- Giới tính -->
+                <div class="form-group">
+                    <label>Giới tính</label>
+                    <div class="radio-group">
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="male">
+                            Nam
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="female">
+                            Nữ
+                        </label>
+                        <label class="radio-label">
+                            <input type="radio" name="gender" value="other">
+                            Không muốn tiết lộ
+                        </label>
+                    </div>
+                </div>
+
+                <!-- Mã giới thiệu -->
+                <div class="form-group">
+                    <label for="referralCode">Mã giới thiệu</label>
+                    <input type="text" id="referralCode" name="referralCode" maxlength="8">
+                    <span class="error-message" id="referralCodeError"></span>
+                </div>
+
+                <!-- Đồng ý điều khoản -->
+                <div class="form-group">
+                    <label class="checkbox-label">
+                        <input type="checkbox" id="agreeTerms" name="agreeTerms" required>
+                        Tôi đồng ý với <a href="#" id="viewTerms">Điều khoản sử dụng</a> <span class="required">*</span>
+                    </label>
+                    <span class="error-message" id="agreeTermsError"></span>
+                </div>
+
+                <!-- Buttons -->
+                <div class="button-group">
+                    <button type="submit" id="registerBtn" disabled>Đăng ký</button>
+                    <button type="button" id="loginBtn">Đăng nhập</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Modal điều khoản -->
+    <div id="termsModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2>Điều khoản sử dụng</h2>
+            <p>Đây là nội dung điều khoản sử dụng của ShopVN.vn...</p>
+            <p>Bằng việc đăng ký tài khoản, bạn đồng ý tuân thủ các điều khoản và điều kiện sử dụng dịch vụ.</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

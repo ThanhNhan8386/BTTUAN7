@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Smoke_Test_Suite" parallel="methods" thread-count="2">
+    <test name="Smoke_Tests">
+        <groups>
+            <run>
+                <include name="smoke"/>
+            </run>
+        </groups>
+        <classes>
+            <class name="dtm.tests.TC_DangNhapTest"/>
+            <class name="dtm.tests.TC_GioHangTest"/>
+            <class name="dtm.tests.TC_TimKiemTest"/>
+            <class name="dtm.tests.TC_CheckoutTest"/>
+        </classes>
+    </test>
+</suite>
